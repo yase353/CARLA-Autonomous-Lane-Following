@@ -1,6 +1,3 @@
-Projen İçin Hazır README Şablonu (README.md)
-Markdown
-
 # CARLA Simülatörü ile Otonom Şerit Takip Sistemi
 
 Bu proje, otonom sürüş tekniklerini öğrenmek ve test etmek amacıyla **CARLA Simülatörü** üzerinde geliştirilmiş bir şerit takip (Lane Keeping) sistemidir. Proje kapsamında görüntü işleme için **OpenCV** ve aracın direksiyon kontrolü için **PID Kontrolcü** entegrasyonu gerçekleştirilmiştir.
